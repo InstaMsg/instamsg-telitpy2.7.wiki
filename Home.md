@@ -15,7 +15,7 @@ download it from [here](https://instamsg.io/client/python) and import it in your
 `import instamsg`
 ### Get a new Instamsg instance
 ````javascript
-var instaMsg = instamsg.InstaMsg(client_id,client_secret,
+var instaMsg = instamsg.InstaMsg(client_id,client_auth_token,
 connectHandler,disConnectHandler, oneToOneMessageHandler,options)
                            
 ````
