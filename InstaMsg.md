@@ -1,25 +1,25 @@
 ***
 ##Constructor
 
-This class is not to be used directly. 
+`InstaMsg(clientId, authKey, connectHandler, disConnectHandler, oneToOneMessageHandler, options={})`
+
+**clientId**: Client id registered on InstaMsg cloud service.<br>
+**authKey**: Authentication key of the client.<br>
+**connectHandler**: Callback to be called on successful connection with InstaMsg cloud service.<br>
+**disConnectHandler**: Callback to be called on successful disconnection from InstaMsg cloud service.<br>
+**oneToOneMessageHandler**: Callback to be called on receiving a one to one message for client.<br>
 
 ***
 ##Methods
 
-`id()`
+`publish(topic, msg, qos, dup, resultHandler, timeout)`
 
-`topic()`
+`subscribe(topic, qos, msgHandler, resultHandler, timeout)`
 
-`qos()`
+`unsubscribe(topics, resultHandler, timeout)`
 
-`isDublicate()`
+`send(clienId, msg, qos, dup, replyHandler, timeout)`
 
-`body()`
-
-`replyTopic() `
-
-`reply() `
-
-`fail() `
+`log(level, message) `
 
 ***
