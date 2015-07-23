@@ -3,10 +3,14 @@
 ###  Description
 This is a reference guide of InstaMsg IoT messaging cloud service for instamsg-telitpy2.7.
 
+## API
+###InstaMsg
+###Message
+###Result
 ***
 
 
-##Quick Start Guide
+## Quick Start Guide
 
 ###   Create an InstaMsg account & get API Keys
 
