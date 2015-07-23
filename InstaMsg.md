@@ -3,11 +3,11 @@
 
 InstaMsg(clientId, authKey, connectHandler, disConnectHandler, oneToOneMessageHandler, options={})
 
-**clientId**: Client id registered on InstaMsg cloud service.
-**authKey**: Authentication key of the client.
-**connectHandler**: Callback to be called on successful connection with InstaMsg cloud service.
-**disConnectHandler**: Callback to be called on successful disconnection from InstaMsg cloud service.
-**oneToOneMessageHandler**: Callback to be called on receiving a one to one message for client.
+**clientId**: Client id registered on InstaMsg cloud service.<br>
+**authKey**: Authentication key of the client.<br>
+**connectHandler**: Callback to be called on successful connection with InstaMsg cloud service.<br>
+**disConnectHandler**: Callback to be called on successful disconnection from InstaMsg cloud service.<br>
+**oneToOneMessageHandler**: Callback to be called on receiving a one to one message for client.<br>
 
 ***
 ##Methods
