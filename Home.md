@@ -4,10 +4,10 @@
 This is a reference guide of InstaMsg IoT messaging cloud service for instamsg-telitpy2.7.
 
 ## API
-[InstaMsg](https://github.com/InstaMsg/instamsg-telitpy2.7/wiki/InstaMsg)
-[Message](https://github.com/InstaMsg/instamsg-telitpy2.7/wiki/Message)
-[Result](https://github.com/InstaMsg/instamsg-telitpy2.7/wiki/Result)
-[Exceptions](https://github.com/InstaMsg/instamsg-telitpy2.7/wiki/Exceptions)
+[InstaMsg](https://github.com/InstaMsg/instamsg-telitpy2.7/wiki/InstaMsg)<br>
+[Message](https://github.com/InstaMsg/instamsg-telitpy2.7/wiki/Message)<br>
+[Result](https://github.com/InstaMsg/instamsg-telitpy2.7/wiki/Result)<br>
+[Exceptions](https://github.com/InstaMsg/instamsg-telitpy2.7/wiki/Exceptions)<br>
 ***
 
 ## Quick Start Guide
